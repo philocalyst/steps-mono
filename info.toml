@@ -1,0 +1,15 @@
+fontform = "monospaced"
+license = "OFL"
+published = 2015
+copyright = " Copyright (c) 2013-2014, Raphaël Bastide <bonjour@raphaelbastide.com>, Jean-Baptiste Morizot <jbmorizot@gmail.com>"
+foundry = "Velvetyne"
+family = "steps-mono"
+summary = "This font was created for the french magazine étapes: to demonstrate a collaborative design on the same font."
+
+[[designer]]
+name = "Raphaël Bastide"
+website = "https://twitter.com/raphaelbastide"
+
+[[designer]]
+name = "Jean-Baptiste Morizot"
+website = "https://twitter.com/jb_morizot"
